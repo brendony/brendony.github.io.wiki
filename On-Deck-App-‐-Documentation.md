@@ -25,7 +25,7 @@ The drop-down menu at the top of the page allows selection of the meet to view.
 At the top-right of the page, a :bust_in_silhouette: user icon indicates whether the app has a recognised user or not. Hovering over this icon brings up a tooltip of the user name and their role:
 ![Screenshot from 2024-10-13 16-35-03](https://github.com/user-attachments/assets/3e2de81b-1522-4bea-8c55-3b41b8aee067)
 
-The :camera: icon button allows a screenshot to be taken of the UI.
+The :camera: camera icon button takes a screenshot of the UI.
 
 At the top-left of the page a :hamburger: hamburger menu allows navigation to other parts of the user interface: 
 ![Screenshot from 2024-10-13 08-12-37](https://github.com/user-attachments/assets/00ff451b-c66f-42dd-b1c0-431391738e3c)
