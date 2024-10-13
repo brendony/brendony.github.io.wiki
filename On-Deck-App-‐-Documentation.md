@@ -35,7 +35,7 @@ Note that the items in the menu are dependent on the permissions of the user:
   - _log in_ or _log out_ entries
 - a _starter_ can see:
   - the _Calendar of Events_
-  - the _Now and Next_ page
+  - the [_Now and Next_][On Deck App - Now and Next] page
   - _log in_ or _log out_ entries
 - a _time-keeper_ can see:
   - the _Calendar of Events_
