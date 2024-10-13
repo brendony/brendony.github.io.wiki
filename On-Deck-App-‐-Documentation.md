@@ -22,7 +22,7 @@ Upon loading [On Deck App](http://on-deck-app-ng.web.app), you are greeted with 
 
 The drop-down menu at the top of the page allows selection of the meet to view.
 
-At the top-right of the page, a :bust_in_silhouette: user icon indicates whether the app has a recognised user or not. Hovering over this icon brings up a toolkit of the user name and their role:
+At the top-right of the page, a :bust_in_silhouette: user icon indicates whether the app has a recognised user or not. Hovering over this icon brings up a tooltip of the user name and their role:
 ![Screenshot from 2024-10-13 16-35-03](https://github.com/user-attachments/assets/3e2de81b-1522-4bea-8c55-3b41b8aee067)
 
 The :camera: icon button allows a screenshot to be taken of the UI.
