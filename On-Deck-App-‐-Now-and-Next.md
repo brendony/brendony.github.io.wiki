@@ -1,6 +1,7 @@
 # Now and Next
 
-![Screenshot from 2024-10-13 08-13-55](https://github.com/user-attachments/assets/ae8e69c9-c79d-4c15-86e6-529754fd7ce3)
+![Screenshot from 2024-10-13 08-13-55](https://github.com/user-attachments/assets/032d3001-2d97-4fd3-b564-ff9615f34b25)
+
 
 The _Now and Next_ page is used by the Starter official to:
 - keep informed of the event and the heat (eg. 50m Backstroke)
