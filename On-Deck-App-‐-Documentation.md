@@ -45,7 +45,7 @@ Note that the items in the menu are dependent on the permissions of the user:
   - the _Calendar of Events_
   - the _People_ page for administrating members
   - the _Handicaps_ page to keep track of the pace of each member in each event
-  - the _Registrations_ page so that members can register to swim in an event during a meet
+  - the [_Registrations_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-Registration) page so that members can register to swim in an event during a meet
   - the _Overview_ page to sum up the meet as it is planned and run
   - the _Details_ page to:
     - re-organise heats and events during the meet
