@@ -44,7 +44,7 @@ Note that the items in the menu are dependent on the permissions of the user:
 - an _administrator_ has access to all pages of the application
   - the _Calendar of Events_
   - the [_People_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-People) page for administrating members
-  - the _Handicaps_ page to keep track of the pace of each member in each event
+  - the [_Handicaps_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-Handicaps) page to keep track of the pace of each member in each event
   - the [_Registrations_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-Registration) page so that members can register to swim in an event during a meet
   - the [_Overview_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-Overview) page to sum up the meet as it is planned and run
   - the _Details_ page to:
