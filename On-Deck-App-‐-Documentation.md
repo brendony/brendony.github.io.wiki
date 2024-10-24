@@ -39,7 +39,7 @@ Note that the items in the menu are dependent on the permissions of the user:
   - _log in_ or _log out_ entries
 - a _time-keeper_ can see:
   - the _Calendar of Events_
-  - the _Time Entry_ page
+  - the [_Time Entry_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-Time-Entry) page
   - _log in_ or _log out_ entries
 - an _administrator_ has access to all pages of the application
   - the _Calendar of Events_
@@ -52,6 +52,6 @@ Note that the items in the menu are dependent on the permissions of the user:
     - change the lanes used during the meet
     - double-check and confirm the entered times and results
   - the [_Now and Next_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-Now-and-Next) page
-  - the _Time Entry_ page
+  - the [_Time Entry_](https://github.com/brendony/brendony.github.io/wiki/On-Deck-App-%E2%80%90-Time-Entry) page
   - _log in_ or _log out_ entries
 
